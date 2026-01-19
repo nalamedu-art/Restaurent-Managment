@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.topNavigationBar {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.navigationContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.siteBrandName {
+  font-weight: bold;
+}
+
+.navigationMenu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.menuLink {
+  color: #333;
+  text-decoration: none;
+}
+
+.logoutButton {
+  background: #dc3545;
+  color: white;
+  padding: 5px 15px;
+  text-decoration: none;
+}
+
+.pageContainer {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.editFormCard {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.formTitle {
+  margin-bottom: 20px;
+}
+
+.formTitle h1 {
+  font-size: 24px;
+}
+
+.messageAlert {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid;
+}
+
+.successMessage {
+  background: #d4edda;
+  border-color: #c3e6cb;
+  color: #155724;
+}
+
+.errorMessage {
+  background: #f8d7da;
+  border-color: #f5c6cb;
+  color: #721c24;
+}
+
+.inputFieldGroup {
+  margin-bottom: 15px;
+}
+
+.inputFieldGroup label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.inputFieldGroup input,
+.inputFieldGroup select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+}
+
+.inputFieldGroup input:focus,
+.inputFieldGroup select:focus {
+  outline: 1px solid #333;
+}
+
+.passwordFieldWrapper {
+  position: relative;
+}
+
+.showPasswordToggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.validationErrorText {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.formButtonsGroup {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.actionButton {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.submitButton {
+    padding: 10px;
+  background: green;
+  color: white;
+}
+
+.cancelButton {
+    padding: 10px;
+  background: #6c757d;
+  color: white;
+}
+
+.userDetailsBox {
+  background: #f0f0f0;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-left: 3px solid #333;
+}
+
+.userDetailsBox p {
+  margin: 3px 0;
+}
